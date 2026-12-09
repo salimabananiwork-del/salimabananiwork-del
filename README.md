@@ -1,14 +1,16 @@
 
+
+
 <div align="center">
 
 # Salima Banani
 
-### Étudiante en informatique | A la recherche d'une alternance
+### Étudiante en informatique | À la recherche d'une alternance pour septembre 2027
 
-*De la ligne de conduite aux lignes de code.*
+*Des lignes de production aux lignes de code.*
 
-Étudiante chez CODA, je développe progressivement mes compétences
-en programmation, systèmes et réseaux.
+Étudiante chez CODA à Dijon, je développe mes compétences
+en programmation, systèmes et réseaux, après 5 ans dans l'industrie.
 
 [LinkedIn](https://www.linkedin.com/in/salimabanani/)
 
@@ -16,44 +18,22 @@ en programmation, systèmes et réseaux.
 
 ---
 
+## Mes projets
+
+- ✏️ [Éditeur de dessins SVG](https://github.com/salimabananiwork-del/Projet_c) : un programme en C, utilisable dans le terminal
+- 👟 [Site « Street Style »](https://github.com/Coda-Dijon/html-b1-2026-g6) : un site en HTML et CSS, réalisé en équipe de 4
+
 ## À propos de moi
 
-- 🎓 Étudiante en informatique chez CODA
-- 💻 Apprentissage de la programmation en C
-- 🐧 Découverte de Linux
+- 🎓 Étudiante en Bachelor Informatique chez CODA
+- 🎯 Alternance : 1 semaine à l'école, 3 semaines en entreprise
+- 🐧 Systèmes Linux et réseaux
 - 🔐 Intérêt pour la cybersécurité
-- 🌐 Curieuse des systèmes et réseaux
-- 🎯 Objectif : développer mes compétences et trouver une alternance
 
-## Technologies & outils
+## Technologies et outils
 
-<div align="center">
-
-![C](https://img.shields.io/badge/C-243B63?style=flat-square&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-477DAA?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-9B745C?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-243B63?style=flat-square&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E6D6C3?style=flat-square&logo=html5&logoColor=243B63)
-
-</div>
-
-## Mes objectifs
-
-- Approfondir mes connaissances en programmation
-- Découvrir les infrastructures réseaux
-- Développer mes compétences en cybersécurité
-- Réaliser des projets concrets
+C · Linux · Git · GitHub · HTML · CSS · SVG · Docker
 
 ## En dehors du code
 
 🏂 Snowboard · 🌍 Voyages · 🎮 Culture geek · 🧘 Pilates
-
----
-
-<div align="center">
-
-*Apprendre, explorer et progresser chaque jour.*
-
-💙 Merci de visiter mon profil !
-
-</div>
