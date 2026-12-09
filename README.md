@@ -1,4 +1,4 @@
-<img src="banniere.png" alt="Salima Banani, recherche une alternance en informatique pour septembre 2027" width="100%">
+<img src="banniere.svg" alt="Salima Banani, recherche une alternance en informatique pour septembre 2027" width="100%">
 
 <div align="center">
 
@@ -11,8 +11,13 @@ J'en garde la rigueur, l'esprit d'équipe et le goût du défi.
 
 ## 🚀 Mes projets
 
-<a href="https://github.com/salimabananiwork-del/Projet_c"><img src="projet-c.png" alt="Éditeur de dessins SVG, en langage C" width="48%"></a>
-<a href="https://github.com/Coda-Dijon/html-b1-2026-g6"><img src="street-style.png" alt="Site Street Style, en HTML et CSS" width="48%"></a>
+[![Éditeur de dessins SVG](https://img.shields.io/badge/✏️_Éditeur_de_dessins_SVG-Langage_C-f4593b?style=for-the-badge&labelColor=4a1532)](https://github.com/salimabananiwork-del/Projet_c)
+
+Dessiner des formes depuis le terminal, puis les exporter en image.
+
+[![Site Street Style](https://img.shields.io/badge/👟_Site_Street_Style-HTML_et_CSS-f4593b?style=for-the-badge&labelColor=4a1532)](https://github.com/Coda-Dijon/html-b1-2026-g6)
+
+Site de mode réalisé en équipe de 4, en 4 jours.
 
 ## 🛠️ Mes outils
 
