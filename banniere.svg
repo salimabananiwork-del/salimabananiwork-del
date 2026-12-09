@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Poppins,Segoe UI,Helvetica,Arial,sans-serif" fill="#4a1532">
+<clipPath id="c"><rect width="1200" height="380" rx="28"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="380" fill="#ff8162"/>
+<circle cx="985" cy="180" r="250" fill="#ff9576"/>
+<circle cx="985" cy="180" r="190" fill="#ffb08f"/>
+<circle cx="985" cy="180" r="130" fill="#ffd9c2"/>
+</g>
+<path d="M937 138l-42 42 42 42M1033 138l42 42-42 42M1002 122l-34 116" fill="none" stroke="#4a1532" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="128" font-size="80" font-weight="700">Salima Banani</text>
+<text x="66" y="190" font-size="32" font-weight="700">Recherche alternance en informatique</text>
+<text x="66" y="232" font-size="23">Des lignes de production aux lignes de code</text>
+<rect x="64" y="264" width="310" height="56" rx="28"/>
+<text x="219" y="300" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Rentrée septembre 2027</text>
+</svg>
